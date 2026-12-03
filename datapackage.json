@@ -10,7 +10,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:ba96e2cba5f7a7be066a60ba2f7bfdbed32634eb73bed8d40f218f2a6dc86069",
+      "hash": "sha256:0ca84904feb71258b8aba391b9cee7f96e95dda520f71f0e72fc7d7de5181bf9",
       "bytes": 403,
       "fields": 5,
       "rows": 5,
@@ -33,25 +33,25 @@
           },
           {
             "name": "vlr_suplementacao",
-            "type": "number",
+            "type": "string",
             "title": "Valor Suplementação",
             "description": "Valor, em reais, destinado a reforço de dotação orçamentária.\n"
           },
           {
             "name": "vlr_anulacao",
-            "type": "number",
+            "type": "string",
             "title": "Valor Anulação Crédito",
             "description": "Valor, em reais, da anulação de crédito na dotação orçamentária.\n"
           },
           {
             "name": "vlr_credito_inicial",
-            "type": "number",
+            "type": "string",
             "title": "Valor Crédito Inicial",
             "description": "Valor, em reais, do crédito orçamentário aprovado pela Lei Orçamentária.\n"
           },
           {
             "name": "vlr_credito_autorizado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Crédito Autorizado",
             "description": "Valor total, em reais, correspondente ao somatório dos créditos disponíveis para a execução da despesa.\n"
           }
@@ -66,7 +66,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:0ae76b3a5cd7e81ed5671aa5d43cbc4a00f9d38003845460bb90688be8ae40b5",
+      "hash": "sha256:d0fe7be23eb0ee2340eb60d1cc129b293da5b7cbf3850af454119884bb34710f",
       "bytes": 323,
       "fields": 4,
       "rows": 5,
@@ -89,22 +89,19 @@
           },
           {
             "name": "vlr_cota_aprovada",
-            "type": "number",
+            "type": "string",
             "title": "Valor Cota Aprovada",
             "description": "Valor, em reais, da cota aprovada.\n"
           },
           {
             "name": "vlr_cota_anulada",
-            "type": "number",
+            "type": "string",
             "title": "Valor Anulação Cota Aprovada",
-            "description": "Valor anulado da cota aprovada, em reais.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor anulado da cota aprovada, em reais.\n"
           },
           {
             "name": "vlr_cota_aprovada_liquida",
-            "type": "number",
+            "type": "string",
             "title": "Valor Cota Aprovada Líquida",
             "description": "Valor líquido, em reais, da cota aprovada.\n"
           }
@@ -119,7 +116,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:7e1fdcf614dd4538d2480b60732df3ea3afef305d3190afc4013ee97303af558",
+      "hash": "sha256:adbd7e756769f399ff5ad96c3ba6a0a31fd302adf47b65e48ca8383667a68c9c",
       "bytes": 328,
       "fields": 4,
       "rows": 5,
@@ -142,24 +139,21 @@
           },
           {
             "name": "vlr_credito_inicial",
-            "type": "number",
+            "type": "string",
             "title": "Valor Crédito Inicial",
             "description": "Valor, em reais, do crédito orçamentário aprovado pela Lei Orçamentária.\n"
           },
           {
             "name": "vlr_credito_autorizado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Crédito Autorizado",
             "description": "Valor total, em reais, correspondente ao somatório dos créditos disponíveis para a execução da despesa.\n"
           },
           {
             "name": "vlr_cota_descentralizada",
-            "type": "number",
+            "type": "string",
             "title": "Valor Cota Descentralizada",
-            "description": "Valor, em reais, das cotas descentralizadas às unidades executotas.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, das cotas descentralizadas às unidades executotas.\n"
           }
         ]
       }
@@ -172,7 +166,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:e6b80a76e5a7ed026084787bada9022b782398ffd3d816d6f777ee75ecbfecb1",
+      "hash": "sha256:a5fc8b49918e2853bd3fe49869b63f6f28d8ff9aa9bc2b0d77ad42468811ebca",
       "bytes": 511,
       "fields": 6,
       "rows": 5,
@@ -195,31 +189,31 @@
           },
           {
             "name": "vlr_empenhado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Despesa Empenhada",
             "description": "Valor líquido, em reais, da despesa empenhada.\n"
           },
           {
             "name": "vlr_liquidado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Despesa Liquidada",
             "description": "Valor total da despesa liquidada, em reais.\n"
           },
           {
             "name": "vlr_liquidado_retido",
-            "type": "number",
+            "type": "string",
             "title": "Valor Liquidado Retido",
             "description": "Valor, em reais, referente às retenções - parte da liquidação a favor de terceiros,\nindicado apenas para análise de um documento de liquidação específico.\n"
           },
           {
             "name": "vlr_pago_orcamentario",
-            "type": "number",
+            "type": "string",
             "title": "Valor Pago Orçamentário",
             "description": "Valor pago, por empenho.\n"
           },
           {
             "name": "vlr_pago_financeiro",
-            "type": "number",
+            "type": "string",
             "title": "Valor Pago Financeiro",
             "description": "Valor referente aos pagamentos efetuados através de movimentações bancárias, escriturais e apropriação contábil da despesa.\nEsse cálculo não inclui valor de anulação de despesa paga.\n"
           }
@@ -234,8 +228,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:e3bdf46cb16440f8663e4cc5bf14dc89c5e67d7652635e0ca1cca772e9883111",
-      "bytes": 228,
+      "hash": "sha256:c8c18b59aebc8ee69f9a8d826f10a0e26a4a1cee1dd5c2411c3993847be24177",
+      "bytes": 229,
       "fields": 4,
       "rows": 5,
       "dialect": {
@@ -257,30 +251,21 @@
           },
           {
             "name": "vlr_alem_credito",
-            "type": "number",
+            "type": "string",
             "title": "Valor Além Crédito",
-            "description": "Valor, em reais, da despesa de pessoal pendente de regularização por falta de crédito orçamentário.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, da despesa de pessoal pendente de regularização por falta de crédito orçamentário.\n"
           },
           {
             "name": "vlr_regularizado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Regularizado",
-            "description": "Valor, em reais, da parte regularizada da despesa de pessoal pendente de regularização por falta de crédito orçamentário.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, da parte regularizada da despesa de pessoal pendente de regularização por falta de crédito orçamentário.\n"
           },
           {
             "name": "vlr_anulado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Anulado",
-            "description": "Valor, em reais, da parte anulada da despesa de pessoal pendente de regularização por falta de crédito orçamentário.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, da parte anulada da despesa de pessoal pendente de regularização por falta de crédito orçamentário.\n"
           }
         ]
       }
@@ -293,7 +278,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:49003ef0e20e5263abad744214a9e344399fdb5efd6b9d31e04a7bcb0c8c0c2c",
+      "hash": "sha256:533196b1b78b217dd995bfaa6d36b276b99b2a589677ce502c3226ad18b7ddd8",
       "bytes": 489,
       "fields": 6,
       "rows": 5,
@@ -316,31 +301,31 @@
           },
           {
             "name": "vlr_previsto_inicial",
-            "type": "number",
+            "type": "string",
             "title": "Valor Previsto Inicial",
             "description": "Valor, em reais, da previsão inicial da receita.\n"
           },
           {
             "name": "vlr_previsto_adicional",
-            "type": "number",
+            "type": "string",
             "title": "Valor Previsto Adicional",
             "description": "Valor, em reais, da previsão adicional da receita.\n"
           },
           {
             "name": "vlr_previsto_atualizado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Previsto Atualizado",
             "description": "Valor, em reais, da previsão atualizada da receita.\n"
           },
           {
             "name": "vlr_contabilizado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Contabilizado",
             "description": "Valor, em reais, da receita orçamentária contabilizada.\nAparece negativo quando houve cancelamento da receita.\n"
           },
           {
             "name": "vlr_efetivado_ajustado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Efetivado Ajustado",
             "description": "Valor, em reais, da receita orçamentária efetivada ajustada.\n"
           }
@@ -355,8 +340,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:d5cbe187b82fb8c73dc63c8b0826e9d0ec2a4686e28a34d03a3b9288dc6ad5d9",
-      "bytes": 5591,
+      "hash": "sha256:c369efd4146e451c1d81b9b2a38d560df733e32a9daaf80a4856ec37d549ced2",
+      "bytes": 5588,
       "fields": 20,
       "rows": 25,
       "dialect": {
@@ -378,145 +363,115 @@
           },
           {
             "name": "vlr_inscrito_rpnp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Inscrito Não Processado",
-            "description": "Valor, em reais, de saldo de empenhos.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, de saldo de empenhos.\n"
           },
           {
             "name": "vlr_cancelado_rpnp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Cancelado Não Processado",
-            "description": "Valor cancelado, em reais, de empenho inscrito em Restos a Pagar não processado.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor cancelado, em reais, de empenho inscrito em Restos a Pagar não processado.\n"
           },
           {
             "name": "vlr_restabelecido_rpnp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Restabelecido Não Processado",
-            "description": "Valor restabelecido, em reais, de empenho inscrito em Restos a Pagar não processado, cancelado anteriormente.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor restabelecido, em reais, de empenho inscrito em Restos a Pagar não processado, cancelado anteriormente.\n"
           },
           {
             "name": "vlr_despesa_liquidada_rpnp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Despesa Liquidada",
             "description": "Valor total, em reais, da despesa liquidada de resto a pagar não processado, registrada no exercício.\n"
           },
           {
             "name": "vlr_despesa_liquidada_pagar",
-            "type": "number",
+            "type": "string",
             "title": "Valor Despesa Liquidada a Pagar",
             "description": "Valor total, em reais, do saldo a pagar.\n"
           },
           {
             "name": "vlr_saldo_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Saldo Restos a Pagar Processado",
             "description": "Valor, em reais, de saldo a pagar de despesa liquidada inscrita em Restos a Pagar processado.\n"
           },
           {
             "name": "vlr_saldo_rpnp",
-            "type": "number",
+            "type": "string",
             "title": "Saldo Restos a Pagar Não Processado",
             "description": "Valor, em reais, de saldo a liquidar de empenhos inscritos em Restos a Pagar não processado.\n"
           },
           {
             "name": "vlr_inscrito_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Inscrito Processado",
-            "description": "Valor, em reais, de despesa liquidada de exercícios anteriores.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, de despesa liquidada de exercícios anteriores.\n"
           },
           {
             "name": "vlr_cancelado_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Cancelado Processado",
-            "description": "Valor cancelado, em reais, de despesa liquidada inscrita em Restos a Pagar.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor cancelado, em reais, de despesa liquidada inscrita em Restos a Pagar.\n"
           },
           {
             "name": "vlr_desconto_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Desconto Processado",
-            "description": "Valor, em reais, de abatimento sobre o valor de pagamento de inscrição em Restos a Pagar processado.\nAtenção: não considera os descontos efetuados em pagamentos de retenção/consignação.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, de abatimento sobre o valor de pagamento de inscrição em Restos a Pagar processado.\nAtenção: não considera os descontos efetuados em pagamentos de retenção/consignação.\n"
           },
           {
             "name": "vlr_restabelecido_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Restabelecido Processado",
-            "description": "Valor restabelecido, em reais, de despesa liquidada inscrita, cancelada anteriormente.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor restabelecido, em reais, de despesa liquidada inscrita, cancelada anteriormente.\n"
           },
           {
             "name": "vlr_pago_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Pago Processado",
             "description": "Valor pago, em reais, referente a valor inscrito processado, total ou parcial.\nAtenção: não considera os valores pagos de retenção/consignação.\n"
           },
           {
             "name": "vlr_anulacao_pagamento_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Anulação Pagamento Processado",
             "description": "Valor, em reais, da anulação da despesa através da devolução, do Pagamento de restos a pagar processado.\n"
           },
           {
             "name": "vlr_retencao_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Retenção Processado",
             "description": "Valor restabelecido, em reais, de despesa liquidada inscrita, cancelada anteriormente.\n"
           },
           {
             "name": "vlr_anulacao_retencao_rpp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Anulação Retenção Processado",
-            "description": "Valor, em reais, de anulação do valor de retenção processado.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, de anulação do valor de retenção processado.\n"
           },
           {
             "name": "vlr_anulacao_pago_antecipado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Anulação Pago Antecipado",
-            "description": "Valor total, em reais, de anulação de pago antecipado de restos a pagar.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor total, em reais, de anulação de pago antecipado de restos a pagar.\n"
           },
           {
             "name": "vlr_pago_antecipado_exercicio",
-            "type": "number",
+            "type": "string",
             "title": "Valor Pago Antecipado Exercício",
-            "description": "Valor Contratual Pago antecipado.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor Contratual Pago antecipado.\n"
           },
           {
             "name": "vlr_pago_rpnp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Pago Não Processado",
             "description": "Valor pago, em reais, referente a valor inscrito não processado, total ou parcial.\nAtenção: não considera os valores pagos de retenção/consignação.\n"
           },
           {
             "name": "vlr_retencao_rpnp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Retenção Não Processado",
             "description": "Valor, em reais, de Restos a Pagar não processado de Ordem de Pagamento.\n"
           }
@@ -531,7 +486,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:2b1e2edebe9472a95d5c2ce6f2ccfd2ca6b9fc987a80f98964039eca36acc189",
+      "hash": "sha256:e731817b03121d4158bd1b3be92bb716023243a21d4a342e1aab3a03bf47c0e9",
       "bytes": 1525,
       "fields": 5,
       "rows": 25,
@@ -554,31 +509,25 @@
           },
           {
             "name": "vlr_inscrito_folha",
-            "type": "number",
+            "type": "string",
             "title": "Valor Inscrito Folha",
-            "description": "Valor, em reais, da folha de pagamento de exercícios anteriores inscrita em Restos a Pagar.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor, em reais, da folha de pagamento de exercícios anteriores inscrita em Restos a Pagar.\n"
           },
           {
             "name": "vlr_anulado_folha",
-            "type": "number",
+            "type": "string",
             "title": "Valor Anulado Folha",
-            "description": "Valor anulado, em reais, do saldo da folha de pagamento de exercícios anteriores inscrita em Restos a Pagar - FP.\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": "Valor anulado, em reais, do saldo da folha de pagamento de exercícios anteriores inscrita em Restos a Pagar - FP.\n"
           },
           {
             "name": "vlr_pago_folha",
-            "type": "number",
+            "type": "string",
             "title": "Valor Pago Folha",
             "description": "Valor pago, em reais, referente a valor inscrito processado de folha de pagamento, total ou parcial.\n"
           },
           {
             "name": "vlr_despesa_liquidada_pagar_folha",
-            "type": "number",
+            "type": "string",
             "title": "Valor Despesa Liquidada a Pagar - Folha",
             "description": "Valor, em reais, do saldo a pagar processado de folha de pagamento.\n"
           }
@@ -586,5 +535,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-01T23:37:46"
+  "updated_at": "2026-12-03T14:00:25"
 }
