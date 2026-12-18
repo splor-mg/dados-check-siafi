@@ -1,4 +1,4 @@
-ano,vlr_inscrito_folha,vlr_anulado_folha,vlr_pago_folha,vlr_despesa_liquidada_pagar_folha
+ano,vl_inscrito_rpp_folha,vl_anulado_rpp_folha,vl_pago_rpp_folha,vl_liquidado_a_pagar_rpp_folha
 2011,1509083536.18,408638.53,1241408100.04,267266797.61
 2009,1040481342.8,113357.94,1035153357.61,5214627.25
 2014,1966463772.66,273657.57,1962330365.8,3859749.29
